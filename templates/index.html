@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AQI Prediction & Forecasting System</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-box">
+        <div class="brand-logo">AQI</div>
+        <div>
+          <h2>Air Quality</h2>
+          <p>Analytics System</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" onclick="showPage('dashboard', this)">Dashboard</button>
+        <button class="nav-btn" onclick="showPage('prediction', this)">AQI Prediction</button>
+        <button class="nav-btn" onclick="showPage('classification', this)">Classification</button>
+        <button class="nav-btn" onclick="showPage('forecasting', this)">Forecasting</button>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Air Quality Index Prediction & Forecasting System</h1>
+          <p>Environmental analytics for pollution monitoring, AQI prediction, classification, and forecasting</p>
+        </div>
+      </header>
+
+      <!-- DASHBOARD -->
+      <section id="dashboard" class="page active">
+        <div class="hero-card">
+          <div>
+            <p class="hero-label">BTech Major Project Dashboard</p>
+            <h2>Monitor, Predict, Classify & Forecast AQI</h2>
+            <p class="hero-subtext">Designed for machine learning ,based on environmental intelligence.</p>
+          </div>
+          <div class="hero-actions">
+            <button onclick="goTo('prediction')">Predict AQI</button>
+            <button onclick="goTo('classification')">Classify AQI</button>
+            <button onclick="goTo('forecasting')">Forecast Future AQI</button>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="card stat-card">
+            <p>Total Records</p>
+            <h3>2,06,000</h3>
+          </div>
+          <div class="card stat-card">
+            <p>Models Available</p>
+            <h3>3</h3>
+          </div>
+          <div class="card stat-card">
+            <p>Current Regression Model</p>
+            <h3>Linear Regression</h3>
+          </div>
+          <div class="card stat-card">
+            <p>Classification Accuracy</p>
+            <h3>85.37%</h3>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <div class="card insight-card">
+            <h3>Quick Insights</h3>
+            <ul>
+              <li>PM10 appears as one of the strongest correlated features.</li>
+              <li>Decision Tree provides high interpretability, helping identify key thresholds where AQI categories change.</li>
+              <li>Random Forest delivers the most robust performance by reducing overfitting and improving prediction accuracy across varying conditions.</li>
+            </ul>
+          </div>
+
+          <div class="card metrics-card">
+            <h3>Current Model Metrics</h3>
+            <div class="metric-row"><strong>Linear Regression</strong><span>R² = 0.8537 | RMSE = 65.56</span></div>
+            <div class="metric-row"><strong>Decision Tree</strong><span>Accuracy = 97.00%</span></div>
+            <div class="metric-row"><strong>All Available Models</strong><span>Linear Regression,Random Forest , Decision Tree</span></div>
+          </div>
+        </div>
+
+        <div class="charts-grid">
+          <div class="card chart-card">
+            <h3>AQI Trend Over Time</h3>
+            <canvas id="trendChart"></canvas>
+          </div>
+          <div class="card chart-card">
+            <h3>Pollutant Distribution</h3>
+            <canvas id="pollutantChart"></canvas>
+          </div>
+          <div class="card chart-card">
+            <h3>AQI Category Distribution</h3>
+            <canvas id="categoryChart"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- PREDICTION -->
+      <section id="prediction" class="page">
+        <div class="section-header">
+          <div>
+            <h2>AQI Numeric Prediction</h2>
+            <p>You can use Linear Regression , Decision Tree or Random Forest models. Best Accuracy is of Decision Tree (97.00%)</p>
+          </div>
+        </div>
+
+        <div class="form-layout">
+          <div class="card form-card">
+            <h3>Prediction Input Form</h3>
+            <div class="form-grid">
+              <select id="location"></select>
+              <input type="number" id="latitude" placeholder="Latitude" readonly />
+              <input type="number" id="longitude" placeholder="Longitude" readonly />
+              <input type="number" id="pm25" placeholder="PM 2.5 eg: 25 µg/m³" />
+              <input type="number" id="pm10" placeholder="PM 10 eg: 35 µg/m³" />
+              <input type="number" id="temperature" placeholder="Temperature" />
+              <input type="number" id="humidity" placeholder="Humidity" />
+              <input type="number" id="wind_speed" placeholder="Wind Speed in KM/H" />
+              <input type="number" id="visibility" placeholder="Visibility in KM" />
+              <input id="hour" type="number" placeholder="Hour" />
+              <input id="month" type="number" placeholder="Month" />
+              <select id="is_weekend">
+                <option value="" disabled selected>Is Weekend?</option>
+                <option value="0">NO</option>
+                <option value="1">YES</option>
+              </select>
+              <select id="predModel">
+                <option>Linear Regression</option>
+                <option>Decision Tree</option>
+                <option>Random Forest  </option>
+              </select>
+            </div>
+            <button class="primary-btn" onclick="predictAQI()">Predict AQI</button>
+          </div>
+
+          <div class="right-column">
+            <div class="card result-card" id="predictionResult">
+              <h3>Prediction Result</h3>
+              <p>Enter values and click <strong>Predict AQI</strong>.</p>
+            </div>
+
+            <div class="card side-info-card">
+              <h3>Model Info</h3>
+              <p><strong>Linear Regression:</strong> current model with 85.37% accuracy.</p>
+              <p><strong>Decision Tree:</strong> best performing model with 97.00% accuracy.</p>
+              <p><strong>Random Forest:</strong> ensemble model with 96.98% accuracy.</p>
+              <p><strong>Validation:</strong> add missing value checks, outlier warnings, and sensor data verification later.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLASSIFICATION -->
+      <section id="classification" class="page">
+        <div class="section-header">
+          <div>
+            <h2>AQI Category Classification</h2>
+            <p>Logistic Regression based AQI category prediction interface.</p>
+          </div>
+        </div>
+
+        <div class="form-layout">
+          <div class="card form-card">
+            <h3>Classification Input Form</h3>
+            <div class="form-grid">
+              <select id="classifyLocation"></select>
+              <input type="number" id="c_latitude" placeholder="Latitude" readonly />
+              <input type="number" id="c_longitude" placeholder="Longitude" readonly />
+              <input type="number" id="c_temp" placeholder="Temperature" />
+              <input type="number" id="c_humidity" placeholder="Humidity" />
+              <input type="number" id="c_pm25" placeholder="PM2.5" />
+              <input type="number" id="c_pm10" placeholder="PM10" />
+              <input type="number" id="c_co" placeholder="CO" />
+              <input type="number" id="c_no2" placeholder="NO2" />
+            </div>
+            <button class="primary-btn" onclick="classifyAQI()">Classify AQI Category</button>
+          </div>
+
+          <div class="right-column">
+            <div class="card result-card" id="classificationResult">
+              <h3>Classification Result</h3>
+              <p>Enter values and click <strong>Classify AQI Category</strong>.</p>
+            </div>
+
+            <div class="card legend-card">
+              <h3>AQI Category Legend</h3>
+              <div class="legend-item"><span class="legend-dot good"></span>Good</div>
+              <div class="legend-item"><span class="legend-dot satisfactory"></span>Satisfactory</div>
+              <div class="legend-item"><span class="legend-dot moderate"></span>Moderate</div>
+              <div class="legend-item"><span class="legend-dot poor"></span>Poor</div>
+              <div class="legend-item"><span class="legend-dot verypoor"></span>Very Poor</div>
+              <div class="legend-item"><span class="legend-dot severe"></span>Severe</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORECASTING -->
+      <section id="forecasting" class="page">
+        <div class="section-header">
+          <div>
+            <h2>Future AQI Forecasting</h2>
+            <p>Time-series forecasting UI designed with random forest model integration.</p>
+          </div>
+        </div>
+
+        <div class="card forecast-top-card">
+          <div class="forecast-controls">
+            <select id="forecastLocation"></select>
+            <input type="number" id="forecastLatitude" placeholder="Latitude" readonly />
+            <input type="number" id="forecastLongitude" placeholder="Longitude" readonly />
+            <input type="datetime-local" id="forecastStart" />
+          </div>
+
+          <div class="forecast-tabs">
+            <button class="tab-btn active" onclick="setForecast(this, 1)">Next Hour</button>
+            <button class="tab-btn" onclick="setForecast(this, 6)">Next 6 Hours</button>
+            <button class="tab-btn" onclick="setForecast(this, 12)">Next 12 Hours</button>
+            <button class="tab-btn" onclick="setForecast(this, 24)">Next 24 Hours</button>
+            <button class="primary-btn" onclick="updateForecast()">Generate Forecast</button>
+          </div>
+        </div>
+
+        <div class="forecast-layout">
+          <div class="card chart-card">
+            <h3>Historical vs Forecast AQI</h3>
+            <canvas id="forecastChart"></canvas>
+          </div>
+
+          <div class="card result-card" id="forecastResult">
+            <h3>Forecast Output</h3>
+            <p>Generate a forecast to preview future AQI trend.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+ <script src="/static/script.js"></script>
+</body>
+</html>

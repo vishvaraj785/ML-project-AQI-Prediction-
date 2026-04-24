@@ -1,0 +1,313 @@
+{
+  "states": [
+    {
+      "state": "Andhra Pradesh",
+      "capital": "Amaravati",
+      "cities": [
+        { "city": "Amaravati", "lat": 16.5062, "lon": 80.6480, "type": "Capital" },
+        { "city": "Visakhapatnam", "lat": 17.6868, "lon": 83.2185, "type": "Famous City" },
+        { "city": "Vijayawada", "lat": 16.5062, "lon": 80.6480, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "capital": "Itanagar",
+      "cities": [
+        { "city": "Itanagar", "lat": 27.0844, "lon": 93.6053, "type": "Capital" },
+        { "city": "Tawang", "lat": 27.5861, "lon": 91.8650, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Assam",
+      "capital": "Dispur",
+      "cities": [
+        { "city": "Dispur", "lat": 26.1433, "lon": 91.7898, "type": "Capital" },
+        { "city": "Guwahati", "lat": 26.1445, "lon": 91.7362, "type": "Major City" },
+        { "city": "Dibrugarh", "lat": 27.4728, "lon": 94.9120, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Bihar",
+      "capital": "Patna",
+      "cities": [
+        { "city": "Patna", "lat": 25.5941, "lon": 85.1376, "type": "Capital" },
+        { "city": "Gaya", "lat": 24.7914, "lon": 85.0002, "type": "Famous City" },
+        { "city": "Muzaffarpur", "lat": 26.1209, "lon": 85.3647, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Chhattisgarh",
+      "capital": "Raipur",
+      "cities": [
+        { "city": "Raipur", "lat": 21.2514, "lon": 81.6296, "type": "Capital" },
+        { "city": "Bilaspur", "lat": 22.0796, "lon": 82.1409, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Goa",
+      "capital": "Panaji",
+      "cities": [
+        { "city": "Panaji", "lat": 15.4909, "lon": 73.8278, "type": "Capital" },
+        { "city": "Margao", "lat": 15.2993, "lon": 73.9580, "type": "Famous City" },
+        { "city": "Vasco da Gama", "lat": 15.3959, "lon": 73.8156, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Gujarat",
+      "capital": "Gandhinagar",
+      "cities": [
+        { "city": "Gandhinagar", "lat": 23.2156, "lon": 72.6369, "type": "Capital" },
+        { "city": "Ahmedabad", "lat": 23.0225, "lon": 72.5714, "type": "Major City" },
+        { "city": "Surat", "lat": 21.1702, "lon": 72.8311, "type": "Major City" },
+        { "city": "Vadodara", "lat": 22.3072, "lon": 73.1812, "type": "Major City" },
+        { "city": "Rajkot", "lat": 22.3039, "lon": 70.8022, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Haryana",
+      "capital": "Chandigarh",
+      "cities": [
+        { "city": "Chandigarh", "lat": 30.7333, "lon": 76.7794, "type": "Capital" },
+        { "city": "Gurugram", "lat": 28.4595, "lon": 77.0266, "type": "Major City" },
+        { "city": "Faridabad", "lat": 28.4089, "lon": 77.3178, "type": "Major City" },
+        { "city": "Panipat", "lat": 29.3909, "lon": 76.9635, "type": "Famous City" },
+        { "city": "Hisar", "lat": 29.1492, "lon": 75.7217, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Himachal Pradesh",
+      "capital": "Shimla",
+      "cities": [
+        { "city": "Shimla", "lat": 31.1048, "lon": 77.1734, "type": "Capital" },
+        { "city": "Manali", "lat": 32.2396, "lon": 77.1887, "type": "Famous City" },
+        { "city": "Dharamshala", "lat": 32.2190, "lon": 76.3234, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Jharkhand",
+      "capital": "Ranchi",
+      "cities": [
+        { "city": "Ranchi", "lat": 23.3441, "lon": 85.3096, "type": "Capital" },
+        { "city": "Jamshedpur", "lat": 22.8046, "lon": 86.2029, "type": "Major City" },
+        { "city": "Dhanbad", "lat": 23.7957, "lon": 86.4304, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "capital": "Bengaluru",
+      "cities": [
+        { "city": "Bengaluru", "lat": 12.9716, "lon": 77.5946, "type": "Capital" },
+        { "city": "Mysuru", "lat": 12.2958, "lon": 76.6394, "type": "Famous City" },
+        { "city": "Mangaluru", "lat": 12.9141, "lon": 74.8560, "type": "Major City" },
+        { "city": "Hubballi", "lat": 15.3647, "lon": 75.1240, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Kerala",
+      "capital": "Thiruvananthapuram",
+      "cities": [
+        { "city": "Thiruvananthapuram", "lat": 8.5241, "lon": 76.9366, "type": "Capital" },
+        { "city": "Kochi", "lat": 9.9312, "lon": 76.2673, "type": "Major City" },
+        { "city": "Kozhikode", "lat": 11.2588, "lon": 75.7804, "type": "Major City" },
+        { "city": "Alappuzha", "lat": 9.4981, "lon": 76.3388, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Madhya Pradesh",
+      "capital": "Bhopal",
+      "cities": [
+        { "city": "Bhopal", "lat": 23.2599, "lon": 77.4126, "type": "Capital" },
+        { "city": "Indore", "lat": 22.7196, "lon": 75.8577, "type": "Major City" },
+        { "city": "Gwalior", "lat": 26.2183, "lon": 78.1828, "type": "Major City" },
+        { "city": "Jabalpur", "lat": 23.1815, "lon": 79.9864, "type": "Major City" },
+        { "city": "Ujjain", "lat": 23.1765, "lon": 75.7885, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Maharashtra",
+      "capital": "Mumbai",
+      "cities": [
+        { "city": "Mumbai", "lat": 19.0760, "lon": 72.8777, "type": "Capital" },
+        { "city": "Pune", "lat": 18.5204, "lon": 73.8567, "type": "Major City" },
+        { "city": "Nagpur", "lat": 21.1458, "lon": 79.0882, "type": "Major City" },
+        { "city": "Nashik", "lat": 19.9975, "lon": 73.7898, "type": "Major City" },
+        { "city": "Aurangabad", "lat": 19.8762, "lon": 75.3433, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Manipur",
+      "capital": "Imphal",
+      "cities": [
+        { "city": "Imphal", "lat": 24.8170, "lon": 93.9368, "type": "Capital" }
+      ]
+    },
+    {
+      "state": "Meghalaya",
+      "capital": "Shillong",
+      "cities": [
+        { "city": "Shillong", "lat": 25.5788, "lon": 91.8933, "type": "Capital" },
+        { "city": "Cherrapunji", "lat": 25.2708, "lon": 91.7324, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Mizoram",
+      "capital": "Aizawl",
+      "cities": [
+        { "city": "Aizawl", "lat": 23.7271, "lon": 92.7176, "type": "Capital" }
+      ]
+    },
+    {
+      "state": "Nagaland",
+      "capital": "Kohima",
+      "cities": [
+        { "city": "Kohima", "lat": 25.6751, "lon": 94.1086, "type": "Capital" },
+        { "city": "Dimapur", "lat": 25.9063, "lon": 93.7276, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Odisha",
+      "capital": "Bhubaneswar",
+      "cities": [
+        { "city": "Bhubaneswar", "lat": 20.2961, "lon": 85.8245, "type": "Capital" },
+        { "city": "Cuttack", "lat": 20.4625, "lon": 85.8830, "type": "Major City" },
+        { "city": "Puri", "lat": 19.8135, "lon": 85.8312, "type": "Famous City" },
+        { "city": "Rourkela", "lat": 22.2604, "lon": 84.8536, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Punjab",
+      "capital": "Chandigarh",
+      "cities": [
+        { "city": "Chandigarh", "lat": 30.7333, "lon": 76.7794, "type": "Capital" },
+        { "city": "Ludhiana", "lat": 30.9000, "lon": 75.8573, "type": "Major City" },
+        { "city": "Amritsar", "lat": 31.6340, "lon": 74.8723, "type": "Major City" },
+        { "city": "Jalandhar", "lat": 31.3260, "lon": 75.5762, "type": "Major City" },
+        { "city": "Patiala", "lat": 30.3398, "lon": 76.3869, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Rajasthan",
+      "capital": "Jaipur",
+      "cities": [
+        { "city": "Jaipur", "lat": 26.9124, "lon": 75.7873, "type": "Capital" },
+        { "city": "Jodhpur", "lat": 26.2389, "lon": 73.0243, "type": "Major City" },
+        { "city": "Udaipur", "lat": 24.5854, "lon": 73.7125, "type": "Famous City" },
+        { "city": "Kota", "lat": 25.2138, "lon": 75.8648, "type": "Major City" },
+        { "city": "Ajmer", "lat": 26.4499, "lon": 74.6399, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Sikkim",
+      "capital": "Gangtok",
+      "cities": [
+        { "city": "Gangtok", "lat": 27.3389, "lon": 88.6065, "type": "Capital" }
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "capital": "Chennai",
+      "cities": [
+        { "city": "Chennai", "lat": 13.0827, "lon": 80.2707, "type": "Capital" },
+        { "city": "Coimbatore", "lat": 11.0168, "lon": 76.9558, "type": "Major City" },
+        { "city": "Madurai", "lat": 9.9252, "lon": 78.1198, "type": "Major City" },
+        { "city": "Tiruchirappalli", "lat": 10.7905, "lon": 78.7047, "type": "Major City" },
+        { "city": "Ooty", "lat": 11.4064, "lon": 76.6932, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "capital": "Hyderabad",
+      "cities": [
+        { "city": "Hyderabad", "lat": 17.3850, "lon": 78.4867, "type": "Capital" },
+        { "city": "Warangal", "lat": 17.9689, "lon": 79.5941, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Tripura",
+      "capital": "Agartala",
+      "cities": [
+        { "city": "Agartala", "lat": 23.8315, "lon": 91.2868, "type": "Capital" }
+      ]
+    },
+    {
+      "state": "Uttar Pradesh",
+      "capital": "Lucknow",
+      "cities": [
+        { "city": "Lucknow", "lat": 26.8467, "lon": 80.9462, "type": "Capital" },
+        { "city": "Kanpur", "lat": 26.4499, "lon": 80.3319, "type": "Major City" },
+        { "city": "Varanasi", "lat": 25.3176, "lon": 82.9739, "type": "Major City" },
+        { "city": "Agra", "lat": 27.1767, "lon": 78.0081, "type": "Major City" },
+        { "city": "Noida", "lat": 28.5355, "lon": 77.3910, "type": "Major City" },
+        { "city": "Ghaziabad", "lat": 28.6692, "lon": 77.4538, "type": "Major City" },
+        { "city": "Prayagraj", "lat": 25.4358, "lon": 81.8463, "type": "Major City" },
+        { "city": "Bareilly", "lat": 28.3670, "lon": 79.4304, "type": "Major City" },
+        { "city": "Meerut", "lat": 28.9845, "lon": 77.7064, "type": "Major City" },
+        { "city": "Aligarh", "lat": 27.8974, "lon": 78.0880, "type": "Major City" },
+        { "city": "Moradabad", "lat": 28.8386, "lon": 78.7733, "type": "Major City" },
+        { "city": "Jhansi", "lat": 25.4484, "lon": 78.5685, "type": "Famous City" },
+        { "city": "Ayodhya", "lat": 26.7999, "lon": 82.2042, "type": "Famous City" },
+        { "city": "Mathura", "lat": 27.4924, "lon": 77.6737, "type": "Famous City" },
+        { "city": "Gorakhpur", "lat": 26.7606, "lon": 83.3732, "type": "Major City" }
+      ]
+    },
+    {
+      "state": "Uttarakhand",
+      "capital": "Dehradun",
+      "cities": [
+        { "city": "Dehradun", "lat": 30.3165, "lon": 78.0322, "type": "Capital" },
+        { "city": "Haridwar", "lat": 29.9457, "lon": 78.1642, "type": "Famous City" },
+        { "city": "Rishikesh", "lat": 30.0869, "lon": 78.2676, "type": "Famous City" },
+        { "city": "Nainital", "lat": 29.3919, "lon": 79.4542, "type": "Famous City" }
+      ]
+    },
+    {
+      "state": "West Bengal",
+      "capital": "Kolkata",
+      "cities": [
+        { "city": "Kolkata", "lat": 22.5726, "lon": 88.3639, "type": "Capital" },
+        { "city": "Siliguri", "lat": 26.7271, "lon": 88.3953, "type": "Major City" },
+        { "city": "Durgapur", "lat": 23.5204, "lon": 87.3119, "type": "Major City" },
+        { "city": "Darjeeling", "lat": 27.0410, "lon": 88.2663, "type": "Famous City" }
+      ]
+    }
+  ],
+  "unionTerritories": [
+    {
+      "ut": "Delhi",
+      "capital": "New Delhi",
+      "cities": [
+        { "city": "New Delhi", "lat": 28.6139, "lon": 77.2090, "type": "Capital" },
+        { "city": "Delhi", "lat": 28.7041, "lon": 77.1025, "type": "Major City" }
+      ]
+    },
+    {
+      "ut": "Jammu and Kashmir",
+      "capital": "Srinagar (Summer), Jammu (Winter)",
+      "cities": [
+        { "city": "Srinagar", "lat": 34.0837, "lon": 74.7973, "type": "Capital" },
+        { "city": "Jammu", "lat": 32.7266, "lon": 74.8570, "type": "Capital" }
+      ]
+    },
+    {
+      "ut": "Ladakh",
+      "capital": "Leh",
+      "cities": [
+        { "city": "Leh", "lat": 34.1526, "lon": 77.5770, "type": "Capital" }
+      ]
+    },
+    {
+      "ut": "Puducherry",
+      "capital": "Puducherry",
+      "cities": [
+        { "city": "Puducherry", "lat": 11.9416, "lon": 79.8083, "type": "Capital" }
+      ]
+    },
+    {
+      "ut": "Chandigarh",
+      "capital": "Chandigarh",
+      "cities": [
+        { "city": "Chandigarh", "lat": 30.7333, "lon": 76.7794, "type": "Capital" }
+      ]
+    }
+  ]
+}
